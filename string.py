@@ -1,22 +1,26 @@
-text = "Python Programming"
+# text = "Python Programming"
 
-print(text[0])
-print(text[1])
-print(text[-1])
-print(text[0:6])
-print(text[7:])
-print(text[:6])
-print(text[::-1])
+# print(text[0])
+# print(text[1])
+# print(text[-1])
+# print(text[0:6])
+# print(text[7:])
+# print(text[:6])
+# print(text[::-1])
 
-name = "Vinay kumar"
-print(name.upper())
-print(name.lower())
+# name = "Vinay kumar"
+# print(name.upper())
+# print(name.lower())
+
+# name="Vinnu"
+# print(name.replace("u","yyy"))
 
 sentence = "I love python"
 print(sentence.replace("python", "coding"))
 print(sentence.split())
 print("-".join(["a", "b", "c"]))
 print("python" in sentence)
+print(sentence.endswith("thon"))
 
 numbers = [10, 20, 30, 40, 50]
 mixed = ["apple", 25, 3.5, True]
