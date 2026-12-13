@@ -28,12 +28,12 @@ def display_student(**kwargs):
         print(f"{key}: {value}")
 display_student(name="Vinay", age=20, course="Python", grade="A")
 
-def count_vowels(text):
-    vowels = "aeiouAEIOU"
-    count = 0
-    for ch in text:
-        if ch in vowels:
-            count += 1
-    return count
+# def count_vowels(text):
+#     vowels = "aeiouAEIOU"
+#     count = 0
+#     for ch in text:
+#         if ch in vowels:
+#             count += 1
+#     return count
 
-print(count_vowels("Hello Python"))
+# print(count_vowels("Hello Python"))
